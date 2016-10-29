@@ -15,3 +15,8 @@
 ## Deploy Static Content
     php bin/magento setup:static-content:deploy
     php bin/magento setup:static-content:deploy de_DE
+
+## WATCH OUT
+Set correct user:group (chown)
+
+    chown -R bitnami:daemon htdocs

@@ -13,6 +13,8 @@
     bin/magento magesetup:setup:run <countrycode>
 
 ## Deploy Static Content
+as root
+
     php bin/magento setup:static-content:deploy
     php bin/magento setup:static-content:deploy de_DE
 
